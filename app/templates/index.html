@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Next Word Predictor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main>
+    <h1>Next Word Predictor</h1>
+    <p id="hint">Type a few words, then click a suggestion or press Tab to take the first one.</p>
+    <textarea id="text" rows="6" aria-label="Your text" aria-describedby="hint"
+              placeholder="I have no" autofocus></textarea>
+    <div id="suggestions" aria-label="Suggested next words"></div>
+    <p id="status" role="status"></p>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
